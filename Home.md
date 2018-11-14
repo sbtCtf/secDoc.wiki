@@ -22,3 +22,8 @@ http://www.intellilink.co.jp/article/column/ctf01.html
 # セキュリティガイドライン
 ## IoTのセキュリティガイドラインまとめ
 https://qiita.com/ntakahashi/items/6c4581d44bca7bfa09f5
+
+# バイナリアンになるために
+## マルウェア解析に必要な素養～導入編～
+https://hackmd.io/s/HkV9t7chW
+
