@@ -1,6 +1,8 @@
 Welcome to the secDoc wiki!
 
 # 暗号通信
+## 評価
+https://www.ssllabs.com/ssltest/index.html
 
 ## プロフェッショナルSSL/TLS
 （紙書籍＋電子書籍）
